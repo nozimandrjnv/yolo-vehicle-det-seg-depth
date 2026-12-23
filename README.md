@@ -96,7 +96,7 @@ Modeller `app/src/main/assets/models/` klasöründe, APK'nın içinde gelir. Hep
 | Model dosyası | Görev | Mimari | Sonuç |
 | :--- | :--- | :--- | :--- |
 | `vehicle_detection.tflite` | Nesne tespiti, 13 sınıf | YOLOv8m | mAP@50 **%98,4** • mAP@50-95 **%89,3** • P **%97,7** • R **%95,8** |
-| `car_parts_yolo26_seg.tflite` | Segmentasyon: car, wheel, front_windscreen | YOLO26m-seg | Mask mAP@50 **%97,5** (car %98,7 • wheel %97,8 • ön cam %96,1) |
+| `car_parts_yolo26_seg.tflite` | Segmentasyon: car, wheel, front_windscreen | YOLO26m-seg | Mask mAP@50 **%97,5** (car %98,7 • wheel %97,8 • front_windscreen %96,1) |
 | `yolo26m_depth_best_640_fp32.tflite` | Metrik derinlik (metre) | YOLO26m-Depth | CARLA RMSE **4,25 → 2,80 m** • KITTI RMSE **1,85 → 1,82 m** |
 
 **Eğitim özeti**
